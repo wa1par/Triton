@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Triton Surfwear - Polos de surf premium y ecológicos. Confeccionados con algodón orgánico, protección UV 50+ y tecnología de secado rápido. Personaliza tu polo de surf en línea.">
+  <title>Triton | Polos de Surf Premium e Interactivos</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Remix Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Glows for Premium Aesthetic -->
+  <div class="glow-sphere glow-1"></div>
+  <div class="glow-sphere glow-2"></div>
+  <div class="glow-sphere glow-3"></div>
+
+  <!-- Header / Navigation -->
+  <header id="main-header" class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="logo" id="logo-link">
+        <svg class="logo-svg" viewBox="0 0 50 50" width="40" height="40">
+          <path d="M 25,5 L 25,45 M 10,12 L 15,12 C 15,25 21,28 25,28 C 29,28 35,25 35,12 L 40,12 M 10,9 L 10,12 M 40,9 L 40,12 M 25,5 L 21,9 M 25,5 L 29,9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        </svg>
+        <span class="logo-text">TRITON</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Inicio</a></li>
+          <li><a href="#features" class="nav-link">Tecnología</a></li>
+          <li><a href="#catalog" class="nav-link">Catálogo</a></li>
+          <li><a href="#customizer" class="nav-link">Personalizador</a></li>
+          <li><a href="#testimonials" class="nav-link">Opiniones</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn cart-toggle-btn" id="cart-toggle-btn" aria-label="Abrir carrito">
+          <i class="ri-shopping-bag-line"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu de navegación">
+          <i class="ri-menu-4-line" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge-premium animate-fade-in">Colección Océano 2026</span>
+          <h1 class="hero-title animate-slide-up">Siente la marea. <br><span class="gradient-text">Viste el océano.</span></h1>
+          <p class="hero-description animate-fade-in-delayed">
+            Polos de surf de alto rendimiento y estilo premium. Confeccionados éticamente con algodón orgánico y tecnología de secado rápido que resiste el viento y las olas.
+          </p>
+          <div class="hero-actions animate-fade-in-delayed">
+            <a href="#catalog" class="btn btn-primary" id="hero-cta-shop">Ver Catálogo</a>
+            <a href="#customizer" class="btn btn-secondary" id="hero-cta-customize">Personalizar Polo <i class="ri-magic-line"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-scale-up">
+          <div class="visual-card">
+            <!-- 3D-Like SVG Interactive Hero Polo -->
+            <div class="hero-polo-container">
+              <svg class="polo-svg-graphic" viewBox="0 0 400 400" id="hero-polo-svg">
+                <defs>
+                  <filter id="hero-shadow" x="-10%" y="-10%" width="120%" height="120%">
+                    <feDropShadow dx="0" dy="15" stdDeviation="10" flood-color="#000" flood-opacity="0.25" />
+                  </filter>
+                  <linearGradient id="hero-body-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+                    <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+                    <stop offset="100%" stop-color="#000000" stop-opacity="0.3"/>
+                  </linearGradient>
+                  <linearGradient id="hero-sleeve-l-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#000000" stop-opacity="0.25"/>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+                  </linearGradient>
+                  <linearGradient id="hero-sleeve-r-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+                    <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+                  </linearGradient>
+                </defs>
+                <g filter="url(#hero-shadow)">
+                  <!-- Left Sleeve -->
+                  <path class="sleeve-left" d="M 120,120 L 70,160 L 90,200 L 135,165 Z" fill="#0c2c4d" />
+                  <path d="M 120,120 L 70,160 L 90,200 L 135,165 Z" fill="url(#hero-sleeve-l-grad)" />
+                  <path class="cuff-left" d="M 70,160 L 65,164 L 85,204 L 90,200 Z" fill="#00f2fe" />
+
+                  <!-- Right Sleeve -->
+                  <path class="sleeve-right" d="M 280,120 L 330,160 L 310,200 L 265,165 Z" fill="#0c2c4d" />
+                  <path d="M 280,120 L 330,160 L 310,200 L 265,165 Z" fill="url(#hero-sleeve-r-grad)" />
+                  <path class="cuff-right" d="M 330,160 L 335,164 L 315,204 L 310,200 Z" fill="#00f2fe" />
+
+                  <!-- Main Body -->
+                  <path class="polo-body" d="M 120,120 L 135,165 L 140,340 Q 200,345 260,340 L 265,165 L 280,120 Q 200,125 120,120 Z" fill="#0c2c4d" />
+                  <path d="M 120,120 L 135,165 L 140,340 Q 200,345 260,340 L 265,165 L 280,120 Q 200,125 120,120 Z" fill="url(#hero-body-grad)" />
+
+                  <!-- Folds & Shading details -->
+                  <path d="M 135,165 Q 170,180 200,175 Q 230,180 265,165" fill="none" stroke="#000000" stroke-width="3" stroke-opacity="0.1" />
+                  <path d="M 140,240 Q 200,252 260,235" fill="none" stroke="#000000" stroke-width="4" stroke-opacity="0.08" />
+                  <path d="M 140,295 Q 200,305 260,290" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.08" />
+
+                  <!-- Placket -->
+                  <path class="placket" d="M 190,125 L 210,125 L 210,195 Q 200,200 190,195 Z" fill="#0c2c4d" />
+                  <path d="M 190,125 L 210,125 L 210,195 Q 200,200 190,195 Z" fill="url(#hero-body-grad)" />
+                  <line x1="200" y1="125" x2="200" y2="190" stroke="#000000" stroke-opacity="0.15" stroke-width="1" />
+
+                  <!-- Buttons -->
+                  <circle cx="200" cy="142" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+                  <circle cx="200" cy="162" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+                  <circle cx="200" cy="182" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+
+                  <!-- Collar -->
+                  <path class="collar" d="M 200,128 L 120,120 Q 150,110 200,128 Z" fill="#00f2fe" />
+                  <path class="collar" d="M 200,128 L 280,120 Q 250,110 200,128 Z" fill="#00f2fe" />
+                  <path class="collar" d="M 120,120 L 175,155 L 200,128 L 225,155 L 280,120 Q 200,135 120,120 Z" fill="#00f2fe" />
+                  <path d="M 120,120 L 175,155 L 200,128 L 225,155 L 280,120 Q 200,135 120,120 Z" fill="url(#hero-body-grad)" />
+
+                  <!-- Hem stitch -->
+                  <path d="M 140,335 Q 200,340 260,335" fill="none" stroke="#000000" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="3,2" />
+
+                  <!-- Logo (Trident Gold) -->
+                  <g class="logo-mark" fill="#d4af37" transform="translate(170, 160) scale(0.6)">
+                    <path d="M 0,-15 L 0,15 M -10,-3 L -7,-3 C -7,5 -2,7 0,7 C 2,7 7,5 7,-3 L 10,-3 M -10,-6 L -10,-3 M 10,-6 L 10,-3 M 0,-15 L -3,-10 M 0,-15 L 3,-10" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <!-- Decorative floating badges inside hero card -->
+            <div class="floating-badge badge-1"><i class="ri-shield-check-line"></i> UV 50+</div>
+            <div class="floating-badge badge-2"><i class="ri-windy-line"></i> Secado Rápido</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave Separator -->
+      <div class="wave-separator">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" width="100%" height="80">
+          <path d="M0,32L60,48C120,64,240,96,360,96C480,96,600,64,720,48C840,32,960,32,1080,48C1200,64,1320,96,1380,112L1440,128L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="#070e17"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Tech/Features Section -->
+    <section id="features" class="features-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Rendimiento e Innovación</span>
+          <h2 class="section-title">Diseñados para los elementos</h2>
+          <p class="section-desc">Unimos la elegancia del polo clásico con la resistencia técnica que exige la vida en el océano.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal-item">
+            <div class="feature-icon">
+              <i class="ri-leaf-line"></i>
+            </div>
+            <h3>Algodón Orgánico Premium</h3>
+            <p>Fibra 100% natural, cultivada sin pesticidas. Brinda un tacto ultra suave y una transpirabilidad superior en climas costeros.</p>
+          </div>
+
+          <div class="feature-card reveal-item">
+            <div class="feature-icon">
+              <i class="ri-windy-line"></i>
+            </div>
+            <h3>Secado Rápido (QuickDry)</h3>
+            <p>Nuestra exclusiva mezcla de fibras expulsa la humedad. Un polo seco en minutos, listo para pasar de la ola al lounge bar.</p>
+          </div>
+
+          <div class="feature-card reveal-item">
+            <div class="feature-icon">
+              <i class="ri-sun-line"></i>
+            </div>
+            <h3>Protección Solar UV 50+</h3>
+            <p>Tratamiento de tejido protector certificado que bloquea el 98% de los rayos UVA y UVB dañinos bajo el sol del mediodía.</p>
+          </div>
+
+          <div class="feature-card reveal-item">
+            <div class="feature-icon">
+              <i class="ri-anchor-line"></i>
+            </div>
+            <h3>Costuras Activas Duraderas</h3>
+            <p>Costuras planas y reforzadas que evitan el roce y resisten el desgaste por la salitre y el movimiento constante del surf.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-subtitle">Tienda Virtual</span>
+            <h2 class="section-title">Colección Permanente</h2>
+          </div>
+          <!-- Filters -->
+          <div class="catalog-filters" id="catalog-filters">
+            <button class="filter-btn active" data-category="all" id="filter-all">Todos</button>
+            <button class="filter-btn" data-category="classic" id="filter-classic">Básicos</button>
+            <button class="filter-btn" data-category="sport" id="filter-sport">Deportivos</button>
+            <button class="filter-btn" data-category="premium" id="filter-premium">Edición Limitada</button>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid">
+          <!-- Dynamic Content Loaded from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Customizer Section -->
+    <section id="customizer" class="customizer-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Exclusividad</span>
+          <h2 class="section-title">Personalizador Triton</h2>
+          <p class="section-desc">Diseña una prenda única adaptando colores, detalles de cuello, posición y estilo de logo.</p>
+        </div>
+
+        <div class="customizer-container">
+          <!-- Left Column: SVG Preview Card -->
+          <div class="customizer-preview">
+            <div class="preview-card">
+              <div class="polo-preview-wrapper" id="polo-preview-wrapper">
+                <!-- Large Customizer SVG Polo Shirt -->
+                <svg class="custom-polo-svg" viewBox="0 0 400 400" id="custom-polo-svg">
+                  <defs>
+                    <filter id="customizer-shadow" x="-10%" y="-10%" width="120%" height="120%">
+                      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#000" flood-opacity="0.2" />
+                    </filter>
+                    <linearGradient id="cust-body-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+                      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+                      <stop offset="100%" stop-color="#000000" stop-opacity="0.3"/>
+                    </linearGradient>
+                    <linearGradient id="cust-sleeve-l-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#000000" stop-opacity="0.2"/>
+                      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+                    </linearGradient>
+                    <linearGradient id="cust-sleeve-r-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+                      <stop offset="100%" stop-color="#000000" stop-opacity="0.2"/>
+                    </linearGradient>
+                  </defs>
+                  
+                  <g filter="url(#customizer-shadow)" id="custom-polo-group">
+                    <!-- Left Sleeve -->
+                    <path id="cust-sleeve-left" d="M 120,120 L 70,160 L 90,200 L 135,165 Z" fill="#0f263d" />
+                    <path d="M 120,120 L 70,160 L 90,200 L 135,165 Z" fill="url(#cust-sleeve-l-grad)" />
+                    <!-- Left Cuff -->
+                    <path id="cust-cuff-left" d="M 70,160 L 65,164 L 85,204 L 90,200 Z" fill="#00f2fe" />
+
+                    <!-- Right Sleeve -->
+                    <path id="cust-sleeve-right" d="M 280,120 L 330,160 L 310,200 L 265,165 Z" fill="#0f263d" />
+                    <path d="M 280,120 L 330,160 L 310,200 L 265,165 Z" fill="url(#cust-sleeve-r-grad)" />
+                    <!-- Right Cuff -->
+                    <path id="cust-cuff-right" d="M 330,160 L 335,164 L 315,204 L 310,200 Z" fill="#00f2fe" />
+
+                    <!-- Body -->
+                    <path id="cust-body" d="M 120,120 L 135,165 L 140,340 Q 200,345 260,340 L 265,165 L 280,120 Q 200,125 120,120 Z" fill="#0f263d" />
+                    <path d="M 120,120 L 135,165 L 140,340 Q 200,345 260,340 L 265,165 L 280,120 Q 200,125 120,120 Z" fill="url(#cust-body-grad)" />
+
+                    <!-- Shading Folds -->
+                    <path d="M 135,165 Q 170,180 200,175 Q 230,180 265,165" fill="none" stroke="#000000" stroke-width="3" stroke-opacity="0.1" />
+                    <path d="M 140,240 Q 200,252 260,235" fill="none" stroke="#000000" stroke-width="4" stroke-opacity="0.08" />
+                    <path d="M 140,295 Q 200,305 260,290" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.08" />
+
+                    <!-- Placket -->
+                    <path id="cust-placket" d="M 190,125 L 210,125 L 210,195 Q 200,200 190,195 Z" fill="#0f263d" />
+                    <path d="M 190,125 L 210,125 L 210,195 Q 200,200 190,195 Z" fill="url(#cust-body-grad)" />
+                    <line x1="200" y1="125" x2="200" y2="190" stroke="#000000" stroke-opacity="0.15" stroke-width="1" />
+
+                    <!-- Buttons -->
+                    <circle cx="200" cy="142" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+                    <circle cx="200" cy="162" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+                    <circle cx="200" cy="182" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+
+                    <!-- Collar -->
+                    <path id="cust-collar-l" class="cust-collar-part" d="M 200,128 L 120,120 Q 150,110 200,128 Z" fill="#00f2fe" />
+                    <path id="cust-collar-r" class="cust-collar-part" d="M 200,128 L 280,120 Q 250,110 200,128 Z" fill="#00f2fe" />
+                    <path id="cust-collar-m" class="cust-collar-part" d="M 120,120 L 175,155 L 200,128 L 225,155 L 280,120 Q 200,135 120,120 Z" fill="#00f2fe" />
+                    <path d="M 120,120 L 175,155 L 200,128 L 225,155 L 280,120 Q 200,135 120,120 Z" fill="url(#cust-body-grad)" />
+
+                    <!-- Hem -->
+                    <path d="M 140,335 Q 200,340 260,335" fill="none" stroke="#000000" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="3,2" />
+
+                    <!-- Dynamic Logo Anchor -->
+                    <g id="cust-logo-anchor">
+                      <!-- Injected via JavaScript -->
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <div class="preview-details">
+                <span class="preview-name" id="preview-polo-name">Triton Custom Polo</span>
+                <span class="preview-price" id="preview-polo-price">S/ 119.90</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Configuration Options -->
+          <div class="customizer-options">
+            <!-- Selector 1: Color del Polo -->
+            <div class="option-group">
+              <span class="option-title">1. Color Principal</span>
+              <div class="color-options-grid">
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="pacific" checked>
+                  <span class="color-swatch swatch-pacific" title="Azul Pacífico"></span>
+                  <span class="swatch-label">Azul Pacífico</span>
+                </label>
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="teal">
+                  <span class="color-swatch swatch-teal" title="Verde Aqua"></span>
+                  <span class="swatch-label">Verde Aqua</span>
+                </label>
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="coral">
+                  <span class="color-swatch swatch-coral" title="Coral Atardecer"></span>
+                  <span class="swatch-label">Coral Atardecer</span>
+                </label>
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="charcoal">
+                  <span class="color-swatch swatch-charcoal" title="Negro Carbón"></span>
+                  <span class="swatch-label">Negro Carbón</span>
+                </label>
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="sand">
+                  <span class="color-swatch swatch-sand" title="Arena Dorada"></span>
+                  <span class="swatch-label">Arena Dorada</span>
+                </label>
+                <label class="color-swatch-wrapper">
+                  <input type="radio" name="polo-base-color" value="emerald">
+                  <span class="color-swatch swatch-emerald" title="Esmeralda Marina"></span>
+                  <span class="swatch-label">Esmeralda</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Selector 2: Estilo de Cuello y Mangas -->
+            <div class="option-group">
+              <span class="option-title">2. Color de Cuellos y Puños</span>
+              <div class="option-buttons-grid">
+                <button class="opt-btn active" data-collar-style="matching" id="collar-match">Combinado</button>
+                <button class="opt-btn" data-collar-style="cyan" id="collar-cyan">Aqua Glow</button>
+                <button class="opt-btn" data-collar-style="white" id="collar-white">Blanco Nieve</button>
+                <button class="opt-btn" data-collar-style="black" id="collar-black">Negro Carbón</button>
+              </div>
+            </div>
+
+            <!-- Selector 3: Tipo de Logotipo -->
+            <div class="option-group">
+              <span class="option-title">3. Estilo del Logo</span>
+              <div class="option-buttons-grid">
+                <button class="opt-btn active" data-logo-style="trident" id="logo-trident">Tridente Clásico</button>
+                <button class="opt-btn" data-logo-style="wave" id="logo-wave">Ola Minimalista</button>
+                <button class="opt-btn" data-logo-style="none" id="logo-none">Sin Logotipo</button>
+              </div>
+              <div class="logo-color-group" id="logo-color-container">
+                <span class="option-subtitle">Color del Logo:</span>
+                <div class="logo-colors">
+                  <label class="logo-color-swatch">
+                    <input type="radio" name="logo-color" value="gold" checked>
+                    <span class="l-swatch l-swatch-gold" title="Oro"></span>
+                  </label>
+                  <label class="logo-color-swatch">
+                    <input type="radio" name="logo-color" value="white">
+                    <span class="l-swatch l-swatch-white" title="Blanco"></span>
+                  </label>
+                  <label class="logo-color-swatch">
+                    <input type="radio" name="logo-color" value="cyan">
+                    <span class="l-swatch l-swatch-cyan" title="Aqua"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Selector 4: Ubicación del Logo -->
+            <div class="option-group" id="logo-pos-container">
+              <span class="option-title">4. Ubicación del Logo</span>
+              <div class="option-buttons-grid">
+                <button class="opt-btn active" data-logo-pos="chest" id="pos-chest">Pecho Izquierdo</button>
+                <button class="opt-btn" data-logo-pos="sleeve" id="pos-sleeve">Manga Izquierda</button>
+                <button class="opt-btn" data-logo-pos="back" id="pos-back">Espalda Superior</button>
+              </div>
+            </div>
+
+            <!-- Selector 5: Talla -->
+            <div class="option-group">
+              <span class="option-title">5. Seleccionar Talla</span>
+              <div class="size-selector-grid">
+                <label class="size-chip">
+                  <input type="radio" name="polo-size" value="S">
+                  <span>S</span>
+                </label>
+                <label class="size-chip">
+                  <input type="radio" name="polo-size" value="M" checked>
+                  <span>M</span>
+                </label>
+                <label class="size-chip">
+                  <input type="radio" name="polo-size" value="L">
+                  <span>L</span>
+                </label>
+                <label class="size-chip">
+                  <input type="radio" name="polo-size" value="XL">
+                  <span>XL</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Add to Cart Custom Button -->
+            <button class="btn btn-primary btn-block btn-customize-add" id="btn-custom-add-to-cart">
+              Añadir al Carrito <i class="ri-shopping-cart-2-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Comunidad Triton</span>
+          <h2 class="section-title">Lo que dicen los Surfers</h2>
+        </div>
+
+        <div class="testimonial-slider-container">
+          <div class="testimonial-slider" id="testimonial-slider">
+            <div class="testimonial-slide active">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p class="testimonial-text">
+                "El secado rápido del polo Triton es alucinante. Salgo del agua directo a una reunión y el polo ya está seco en minutos. El ajuste es perfecto y el algodón se siente súper fresco bajo el sol de Máncora."
+              </p>
+              <div class="testimonial-user">
+                <div class="user-avatar" style="background-color: #0c192c; color: #00f2fe; display: flex; align-items: center; justify-content: center; font-weight: bold;">CS</div>
+                <div>
+                  <h4 class="user-name">Carlos Sotomayor</h4>
+                  <span class="user-role">Surfista Amateur & Creador de Contenido</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+              </div>
+              <p class="testimonial-text">
+                "Diseñé mi polo con el customizador web en color Arena y el tridente dorado. El envío fue súper rápido y la calidad de la tela superó mis expectativas. Ya tengo 3 de estos polos y los uso a diario."
+              </p>
+              <div class="testimonial-user">
+                <div class="user-avatar" style="background-color: #0c192c; color: #0df; display: flex; align-items: center; justify-content: center; font-weight: bold;">AM</div>
+                <div>
+                  <h4 class="user-name">Andrea Mendoza</h4>
+                  <span class="user-role">Kitesurfista Profesional</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="stars">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+              </div>
+              <p class="testimonial-text">
+                "Un golazo que usen algodón orgánico. Es súper difícil encontrar prendas que tengan buena caída, resistan la sal del mar y además sean amigables con el medio ambiente. Triton dio en el clavo."
+              </p>
+              <div class="testimonial-user">
+                <div class="user-avatar" style="background-color: #0c192c; color: #f59e0b; display: flex; align-items: center; justify-content: center; font-weight: bold;">FV</div>
+                <div>
+                  <h4 class="user-name">Fernando Valdivia</h4>
+                  <span class="user-role">Entrenador de Surf, Chicama</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-arrow" id="slider-prev" aria-label="Anterior opinión"><i class="ri-arrow-left-s-line"></i></button>
+            <div class="slider-dots" id="slider-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <button class="slider-arrow" id="slider-next" aria-label="Siguiente opinión"><i class="ri-arrow-right-s-line"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & FAQ Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container contact-container">
+        <!-- Form -->
+        <div class="contact-form-side">
+          <span class="section-subtitle">¿Tienes alguna duda?</span>
+          <h2 class="section-title">Escríbenos</h2>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Nombre completo</label>
+                <input type="text" id="c-name" required placeholder="Ej. Juan Pérez">
+              </div>
+              <div class="form-group">
+                <label for="c-email">Correo electrónico</label>
+                <input type="email" id="c-email" required placeholder="Ej. juan@triton.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="c-subject">Asunto</label>
+              <input type="text" id="c-subject" required placeholder="¿En qué te podemos ayudar?">
+            </div>
+            <div class="form-group">
+              <label for="c-message">Mensaje</label>
+              <textarea id="c-message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="btn-submit-contact">
+              Enviar Mensaje <i class="ri-send-plane-line"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Info side -->
+        <div class="contact-info-side">
+          <div class="info-block">
+            <h3>Nuestra Filosofía</h3>
+            <p>Nacidos en el Pacífico, creamos ropa para quienes viven cerca de la marea. Cada polo Triton está diseñado en Perú y fabricado bajo procesos sostenibles de comercio justo.</p>
+          </div>
+
+          <div class="info-details">
+            <div class="info-item">
+              <i class="ri-map-pin-line"></i>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Av. Larco 1045, Miraflores, Lima, Perú</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="ri-mail-send-line"></i>
+              <div>
+                <h4>Soporte y Ventas</h4>
+                <p>hola@triton-surfwear.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="ri-whatsapp-line"></i>
+              <div>
+                <h4>Atención Rápida</h4>
+                <p>+51 987 654 321 (Lun - Sáb: 9am - 7pm)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links-container">
+            <h4>Síguenos en el agua</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram de Triton"><i class="ri-instagram-line"></i></a>
+              <a href="#" aria-label="TikTok de Triton"><i class="ri-tiktok-line"></i></a>
+              <a href="#" aria-label="Facebook de Triton"><i class="ri-facebook-box-line"></i></a>
+              <a href="#" aria-label="YouTube de Triton"><i class="ri-youtube-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-out Cart Sidebar -->
+  <div class="cart-sidebar-overlay" id="cart-sidebar-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Tu Carrito</h3>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Cerrar carrito">
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+
+    <!-- Scrollable Items List -->
+    <div class="cart-items" id="cart-items-list">
+      <!-- Added dynamically: if empty, show placeholder -->
+      <div class="cart-empty-message" id="cart-empty-message">
+        <i class="ri-shopping-basket-2-line"></i>
+        <p>Tu carrito está vacío. ¡Explora el catálogo o personaliza tu polo!</p>
+        <a href="#catalog" class="btn btn-secondary btn-sm close-cart-link">Ver catálogo</a>
+      </div>
+    </div>
+
+    <!-- Cart Footer Summary -->
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">S/ 0.00</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Envío (Nacional)</span>
+        <span class="delivery-highlight" id="cart-delivery">Gratis</span>
+      </div>
+      <hr class="cart-divider">
+      <div class="cart-summary-row cart-total-row">
+        <span>Total</span>
+        <span id="cart-total">S/ 0.00</span>
+      </div>
+      <button class="btn btn-primary btn-block btn-checkout" id="btn-checkout">
+        Proceder al Pago <i class="ri-secure-payment-line"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal (Glassmorphism Modal) -->
+  <div class="modal-overlay" id="checkout-modal-overlay">
+    <div class="modal" id="checkout-modal">
+      <button class="close-modal-btn" id="close-modal-btn" aria-label="Cerrar modal"><i class="ri-close-line"></i></button>
+      
+      <div class="modal-content" id="modal-step-checkout">
+        <h3 class="modal-title">Confirmar tu Pedido</h3>
+        <p class="modal-subtitle">Estás a un paso de vestir la marea Triton. Completa tus datos de envío.</p>
+        
+        <form class="checkout-form" id="checkout-form">
+          <div class="form-group">
+            <label for="chk-name">Nombre para la entrega</label>
+            <input type="text" id="chk-name" required placeholder="Ej. Andrea Mendoza">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="chk-phone">Teléfono celular</label>
+              <input type="tel" id="chk-phone" required placeholder="Ej. 987654321">
+            </div>
+            <div class="form-group">
+              <label for="chk-email">Correo para el recibo</label>
+              <input type="email" id="chk-email" required placeholder="Ej. andrea@gmail.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="chk-city">Ciudad / Departamento</label>
+              <input type="text" id="chk-city" required placeholder="Ej. Lima, Piura, Trujillo">
+            </div>
+            <div class="form-group">
+              <label for="chk-zip">Dirección exacta</label>
+              <input type="text" id="chk-zip" required placeholder="Ej. Calle Los Pulpos 124">
+            </div>
+          </div>
+          
+          <div class="checkout-summary-box">
+            <span>Pedido a pagar:</span>
+            <span class="final-total" id="final-checkout-total">S/ 0.00</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="btn-confirm-payment">
+            Confirmar y Pagar <i class="ri-shield-check-line"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Success step -->
+      <div class="modal-content text-center hidden" id="modal-step-success">
+        <div class="success-icon-wrapper">
+          <i class="ri-checkbox-circle-fill"></i>
+        </div>
+        <h3 class="modal-title">¡Compra Exitosa!</h3>
+        <p class="modal-subtitle">Tu orden ha sido registrada en el sistema de Triton. Hemos enviado un correo con el resumen y los detalles de seguimiento.</p>
+        <div class="success-details-box">
+          <p><strong>Nro. de Pedido:</strong> <span id="success-order-id">TRT-9823-2026</span></p>
+          <p><strong>Tiempo estimado:</strong> 2 a 4 días hábiles</p>
+        </div>
+        <button class="btn btn-primary" id="btn-success-close">Volver a la Tienda</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast" id="toast-notification">
+    <i class="ri-checkbox-circle-line toast-icon"></i>
+    <span class="toast-message">Producto añadido al carrito</span>
+  </div>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="logo">
+          <svg class="logo-svg" viewBox="0 0 50 50" width="30" height="30">
+            <path d="M 25,5 L 25,45 M 10,12 L 15,12 C 15,25 21,28 25,28 C 29,28 35,25 35,12 L 40,12 M 10,9 L 10,12 M 40,9 L 40,12 M 25,5 L 21,9 M 25,5 L 29,9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          </svg>
+          <span class="logo-text">TRITON</span>
+        </div>
+        <p class="footer-desc">Vestimenta de surf premium inspirada en el poder del océano. Sostenibilidad, resistencia y diseño de vanguardia en una sola prenda.</p>
+        <span class="copyright">&copy; 2026 Triton Surfwear. Todos los derechos reservados.</span>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#features">Tecnología</a></li>
+          <li><a href="#catalog">Catálogo</a></li>
+          <li><a href="#customizer">Personalizador</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Ayuda y Soporte</h4>
+        <ul>
+          <li><a href="#contact">Contacto</a></li>
+          <li><a href="#">Guía de Tallas</a></li>
+          <li><a href="#">Políticas de Envío</a></li>
+          <li><a href="#">Cambios y Devoluciones</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-subscribe-col">
+        <h4>Únete al Club de Surf</h4>
+        <p>Entérate antes que nadie de nuevas colecciones, olas del mes y ofertas exclusivas.</p>
+        <form class="subscribe-form" id="subscribe-form">
+          <input type="email" placeholder="Tu correo electrónico" required id="sub-email">
+          <button type="submit" aria-label="Suscribirse"><i class="ri-arrow-right-line"></i></button>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
